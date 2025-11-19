@@ -8,7 +8,8 @@ body {
 	min-height: 100vh;
 	font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
 	color: var(--text);
-	background-color: var(--primary);
+	background-image: linear-gradient(to bottom right, var(--backgroundGradientOne), var(--backgroundGradientTwo));
+	background-color: var(--background);
 	opacity: 0;
 	animation: fadeIn 2s forwards;
 }
@@ -89,7 +90,7 @@ header img#currentSign {
 }
 
 header img#currentSign:hover {
-	filter: drop-shadow(5px 5px 2px var(--text));
+	filter: drop-shadow(5px 5px 2px var(--shadow));
 }
 
 main {
@@ -153,7 +154,7 @@ footer {
 	flex-flow: row nowrap;
 	justify-content: space-between;
 	align-items: center;
-	padding: .85rem 2rem 0 2rem;
+	padding: .85rem 2rem .85rem 2rem;
 	border-top: 2px solid var(--text);
 	gap: 1rem;
 }
@@ -189,21 +190,25 @@ footer {
 	width: 1.75rem;
 }
 
-/* about */
-#about {
+/* about & contact */
+#about, 
+#contact {
 	display: flex;
 	justify-content: center;
 	flex-flow: column nowrap;
 }
 
-#about h2 {
+#about h2,
+#contact h2 {
 	flex-basis: 100%;
 	text-align: center;
 	font-size: 2rem;
 }
 
-#about p {
+#about p,
+#contact p {
 	max-width: 70%;
+	font-size: 1.2rem;
 }
 
 #aboutBird {
@@ -212,6 +217,43 @@ footer {
 	float: left;
 }
 
+#contactForm {
+	display: flex;
+	flex-flow: column nowrap;
+	width: 30%;
+	margin: 0 auto;
+	font-size: 1.2rem;
+	text-align: center;
+}
+
+#contactForm input,
+#contactForm textarea {
+	margin-top: .5rem;
+	margin-bottom: 2rem;
+	font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+	font-size: 1.2rem;
+	padding: .5rem;
+	background-color: var(--backgroundGradientTwo);
+	border: 2px solid var(--text);
+	color: var(--text);
+}
+#contactForm label {
+	font-size: 1.5rem;
+}
+#contactForm button {
+	width: 30%;
+	margin: 0 auto;
+	padding: 1rem;
+	font-size: 1.2rem;
+	cursor: pointer;
+	background-color: var(--backgroundGradientOne);
+	border: 2px solid var(--text);
+	color: var(--text);
+}
+#contactForm button:hover {
+	filter: hue-rotate(60deg);
+	transition: .4s;
+}
 
 /* media queries */
 @media(max-width: 1400px) {
@@ -286,11 +328,13 @@ footer {
 .popup .popuptext {
 	visibility: hidden;
 	width: 160px;
-	background-color: #555;
-	color: #fff;
+	background-color: var(--background);
+	background-image: linear-gradient(to top left, var(--backgroundGradientOne), var(--backgroundGradientTwo));
+	border: 2px solid var(--text);
+	color: var(--text);
 	text-align: center;
 	border-radius: 6px;
-	padding: 8px 0;
+	padding: 1rem;
 	position: absolute;
 	z-index: 1;
 	top: 130%;
@@ -300,12 +344,12 @@ footer {
 .popup .popuptext::after {
 	content: "";
 	position: absolute;
-	top: -8%;
+	top: -10%;
 	left: 50%;
 	margin-left: -5px;
 	border-width: 5px;
 	border-style: solid;
-	border-color: #555 transparent transparent transparent;
+	border-color: var(--text) transparent transparent transparent;
 	rotate: 180deg;
 }
 

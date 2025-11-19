@@ -6,7 +6,7 @@ brightnessToggle.addEventListener("click", () => {
 		brightnessToggle.src = `/img/darkmode.svg`;
 		const images = Array.from(document.querySelectorAll("img"));
 		for (const image of images) {
-			if (!(image.classList.contains("soulnestLogo"))) {
+			if (!(image.classList.contains("stillnestLogo"))) {
 				image.style.filter = 'invert(80%)';
 				console.log(image.style.filter)
 			}
@@ -26,12 +26,18 @@ brightnessToggle.addEventListener("click", () => {
 function switchTheme() {
 	const x = document.querySelector('html');
 	if (brightnessToggle.src.includes(`/img/lightmode.svg`)) {
-		x.style.setProperty('--primary', 'rgb(233, 235, 255)');
+		x.style.setProperty('--background', '#D5E5D5');
+		x.style.setProperty('--backgroundGradientOne', '#c6bac6');
+		x.style.setProperty('--backgroundGradientTwo', '#c8d3c2');
+		x.style.setProperty('--shadow', 'black');
 		x.style.setProperty('--text', '#001c41');
 		localStorage.setItem("selectedTheme", "light");
 	}
 	else {
-		x.style.setProperty('--primary', 'rgb(3, 0, 15)');
+		x.style.setProperty('--background', 'rgb(3, 0, 15)');
+		x.style.setProperty('--backgroundGradientOne', 'rgba(32, 3, 51, 1)');
+		x.style.setProperty('--backgroundGradientTwo', 'rgba(52, 4, 52, 1)');
+		x.style.setProperty('shadow', 'whitesmoke');
 		x.style.setProperty('--text', 'rgb(233, 235, 255)');
 		localStorage.setItem("selectedTheme", "dark");
 	}
@@ -52,7 +58,7 @@ document.addEventListener("DOMContentLoaded", () => {
 			brightnessToggle.src = `/img/darkmode.svg`;
 			const images = Array.from(document.querySelectorAll("img"));
 			for (const image of images) {
-				if (!(image.classList.contains("soulnestLogo"))) {
+				if (!(image.classList.contains("stillnestLogo"))) {
 					image.style.filter = 'invert(80%)';
 					console.log(image.style.filter)
 				}
