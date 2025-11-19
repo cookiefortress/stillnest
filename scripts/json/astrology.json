@@ -1,0 +1,50 @@
+{
+  "Aries": {
+    "name": "Aries",
+    "description": "Bold and ambitious, Aries dives headfirst into challenges, thriving on competition and leadership."
+  },
+  "Taurus": {
+    "name": "Taurus",
+    "description": "Reliable and grounded, Taurus values stability, comfort, and persistence in all aspects of life."
+  },
+  "Gemini": {
+    "name": "Gemini",
+    "description": "Curious and communicative, Gemini is a social butterfly with a love for learning and adaptability."
+  },
+  "Cancer": {
+    "name": "Cancer",
+    "description": "Sensitive and nurturing, Cancer is deeply intuitive and values emotional connections with loved ones."
+  },
+  "Leo": {
+    "name": "Leo",
+    "description": "Confident and charismatic, Leo thrives on creativity, self-expression, and being the center of attention."
+  },
+  "Virgo": {
+    "name": "Virgo",
+    "description": "Analytical and meticulous, Virgo values precision, organization, and helping others with practical solutions."
+  },
+  "Libra": {
+    "name": "Libra",
+    "description": "Diplomatic and charming, Libra seeks balance, harmony, and meaningful relationships in life."
+  },
+  "Scorpio": {
+    "name": "Scorpio",
+    "description": "Intense and passionate, Scorpio is deeply emotional, perceptive, and thrives on transformation."
+  },
+  "Sagittarius": {
+    "name": "Sagittarius",
+    "description": "Adventurous and optimistic, Sagittarius craves freedom, exploration, and expanding knowledge."
+  },
+  "Capricorn": {
+    "name": "Capricorn",
+    "description": "Ambitious and disciplined, Capricorn is goal-oriented, practical, and thrives on structure and achievement."
+  },
+  "Aquarius": {
+    "name": "Aquarius",
+    "description": "Innovative and independent, Aquarius values originality, progress, and intellectual pursuits."
+  },
+  "Pisces": {
+    "name": "Pisces",
+    "description": "Dreamy and compassionate, Pisces is deeply intuitive, artistic, and connected to emotions and creativity."
+  }
+}
